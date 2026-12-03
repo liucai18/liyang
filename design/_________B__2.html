@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_stack" name="shell-type"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Nunito+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body { width: 100vw; margin: 0; padding: 0; }
+      body { overscroll-behavior: none; min-height: max(884px, 100dvh); }
+      .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+      .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { display: none; }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {darkMode: "class", theme: {extend: {colors: {"secondary-fixed-dim": "#c2c8c5", "error": "#ba1a1a", "surface-container-lowest": "#ffffff", "on-error-container": "#93000a", "on-background": "#1a1c1b", "inverse-primary": "#9bd2bc", "surface-variant": "#e2e3e0", "surface-bright": "#f9f9f6", "surface-container-high": "#e8e8e5", "surface-tint": "#5a8f7b", "on-surface": "#1a1c1b", "primary": "#5a8f7b", "outline-variant": "#c0c9c3", "on-secondary-fixed": "#171d1b", "primary-container": "#4a7f6b", "surface-container-low": "#f4f4f1", "primary-fixed": "#b6eed7", "on-primary-fixed-variant": "#18503f", "on-tertiary-container": "#fffbff", "on-secondary-container": "#5e6462", "surface-container-highest": "#e2e3e0", "on-tertiary-fixed": "#360e0d", "tertiary-container": "#a16461", "on-primary": "#ffffff", "background": "#f9f9f6", "surface-container": "#eeeeeb", "secondary": "#59605e", "tertiary": "#844d49", "on-tertiary": "#ffffff", "on-surface-variant": "#404944", "on-primary-fixed": "#002117", "surface-dim": "#dadad7", "primary-fixed-dim": "#9bd2bc", "error-container": "#ffdad6", "outline": "#707974", "on-primary-container": "#f5fff8", "tertiary-fixed-dim": "#fdb4af", "secondary-fixed": "#dee4e1", "on-secondary": "#ffffff", "inverse-on-surface": "#f1f1ee", "inverse-surface": "#2f312f", "tertiary-fixed": "#ffdad7", "on-tertiary-fixed-variant": "#6b3835", "on-secondary-fixed-variant": "#424846", "secondary-container": "#dbe1de", "surface": "#f9f9f6", "on-error": "#ffffff"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"space-lg": "1.25rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xl": "2rem", "space-xs": "0.25rem", gutter: "0.75rem", margin: "1.25rem"}, fontFamily: {"body-lg": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "title-sm": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], headline: ["Plus Jakarta Sans"], display: ["Plus Jakarta Sans"], body: ["Nunito Sans"], label: ["Plus Jakarta Sans"]}, fontSize: {"body-lg": ["16px", {lineHeight: "24px", fontWeight: "400"}], "title-md": ["15px", {lineHeight: "22px", fontWeight: "600"}], "body-sm": ["12px", {lineHeight: "18px", fontWeight: "400"}], "headline-lg": ["28px", {lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700"}], "title-lg": ["16px", {lineHeight: "24px", fontWeight: "600"}], "headline-md": ["22px", {lineHeight: "30px", letterSpacing: "-0.01em", fontWeight: "700"}], "label-md": ["12px", {lineHeight: "16px", fontWeight: "600"}], "headline-sm": ["18px", {lineHeight: "26px", fontWeight: "600"}], "label-sm": ["11px", {lineHeight: "14px", letterSpacing: "0.02em", fontWeight: "500"}], "body-md": ["14px", {lineHeight: "22px", fontWeight: "400"}], "title-sm": ["14px", {lineHeight: "20px", fontWeight: "600"}], "label-lg": ["14px", {lineHeight: "20px", fontWeight: "600"}]}}}}
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen">
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+<div class="h-16 px-margin flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<button aria-label="返回" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors" onclick="history.back()">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<img alt="Fresh Pet Adoption Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTFPJhhF1j6I0ydcIzWx7lNUf2Nv0NKRRAqQggeDQLR71NS5ieNL_BG2zeomtsMcsTbT717vjLaIHG9OkMd06PMbiSqpV52ossfhT8DBZ4FGHz0Xy7pJG-XLQE0K_gUMiTR4jZ6LuEeMD0pzFkYUCXSW2AJt56PYscuVIYTfF8o0Ki412k1dKBERyntAecSWHT_Sz10AkZAM_yVTpSGEsveXCbB4bLEiy6uV-n1SU"/>
+<h1 class="font-headline-sm text-headline-sm text-on-surface ml-1">宠物详情页</h1>
+</div>
+<img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl09iRkoNqma46P4d_bSgsveLgfO9pR43FkajFmalNUCtOUmyG4osDo0zXuD1TVzDT2o9OKnctdLJZpaXp6MCipYRhtxQ3tKLPnqWIfXFIOlMvJxwWvZa3yYSLB5ZGXELv0AxFDn2VsMSd4sXKEwen9Ajf0o_v_5rE0q3oKVU3iEPY0MBhIiyutv3pskPpcDjY7P8kn1fCu-AAn0hOvoeJmLKpin0JVmh-b5o23Pc"/>
+</div>
+</header>
+<main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1">
+<div class="flex flex-col w-full gap-space-lg pb-6">
+<!-- 顶部大图轮播 -->
+<div class="relative w-full h-80 rounded-3xl overflow-hidden shadow-md bg-surface-container">
+<div class="flex w-full h-full transition-transform duration-300 ease-out" id="pet-carousel">
+<img class="w-full h-full object-cover shrink-0" data-alt="A heartwarming close-up portrait of Doubao, an adorable 8-month-old Golden Retriever puppy with fluffy golden-cream fur, sitting on a sunlit woven rug in a cozy living room." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1aRLAfb1VFN3Z_y-6Pbb29FF_JxMjywhiAF45WeQPCj0XIbx6kcMwH1h7vISMjHJO0nVz23N5mPeWxXGauGOMAJRSnbQmVnslJzpU4Rkkv77xvaIVF1uTRlGSAbowupxqp_-BuAinztJbdjXt_s25h-8lABubzR0XqonrABpdrXkyxDh6VKjgcPvD3f6yoy_ZgZPXQXVNnJFuArX8Nfjs_5R3WVbMGg4goWb3l4M"/>
+<img class="w-full h-full object-cover shrink-0" data-alt="Doubao the 8-month-old Golden Retriever puppy playfully holding a soft knitted plush bone toy on a warm wooden floor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBytETISTf2Z29OJMY1EEqrs-YpEN7cmxeQ8JqyNlUetutSCtkIol8hD4_2N2o4n9cJpLyU5Ak8wsOKtbAPHkxmyWZl8CLSii5D33jh44gGUSk88D3q-gihNzHsj_vnZyM6VSto2PXZFcKny9wgVB9IzdfhDHIfvfprjmnmtFhNrXofTMT9eWX0SZ3IQafhcO4r4y0R1WfE9jIB9WNbJk6kmD01edoTkXmaLdM6d4I"/>
+<img class="w-full h-full object-cover shrink-0" data-alt="An outdoor lifestyle photo of Doubao the Golden Retriever puppy sitting happily on a lush green park lawn during golden hour." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrRuSJj7b3c5jH_aZif8nOqNdhRlDGjxYBTARAIS8SNMjX-7ggQJzDhgZa4T4MPfGehbhIeH3zp0uX6SR9EuWlNkgTfGlUUT9fiw58Go-lJM9IJBf7hlDz30A7jrWRMzQ_VSWacpS68ANSZovagh1MqSvaccZfnZxx1dCyDs9KgJIEt13gx7XE2vuhD56T-mWd_C23wg7PL8JU26lnU_Tnl3-OWhECE3MoDbsk1rM"/>
+</div>
+<div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-on-surface/40 to-transparent pointer-events-none"></div>
+<!-- 右上角分享与收藏按钮 -->
+<div class="absolute top-4 right-4 flex items-center gap-space-sm">
+<button aria-label="分享" class="w-10 h-10 rounded-full bg-surface/85 backdrop-blur-md text-on-surface flex items-center justify-center shadow-sm active:scale-95 transition-transform" id="share-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+<button aria-label="收藏" class="w-10 h-10 rounded-full bg-surface/85 backdrop-blur-md text-primary flex items-center justify-center shadow-sm active:scale-90 transition-transform" id="fav-btn" type="button">
+<span class="material-symbols-outlined text-[22px]" id="fav-icon">favorite</span>
+</button>
+</div>
+<!-- 左下角轮播指示点 -->
+<div class="absolute bottom-4 left-4 flex items-center gap-1.5 bg-on-surface/30 backdrop-blur-md px-2.5 py-1.5 rounded-full" id="carousel-dots">
+<button aria-label="第1张照片" class="w-5 h-1.5 rounded-full bg-surface transition-all" data-index="0" type="button"></button>
+<button aria-label="第2张照片" class="w-1.5 h-1.5 rounded-full bg-surface/50 transition-all" data-index="1" type="button"></button>
+<button aria-label="第3张照片" class="w-1.5 h-1.5 rounded-full bg-surface/50 transition-all" data-index="2" type="button"></button>
+</div>
+</div>
+<!-- 主信息大卡片 -->
+<div class="w-full bg-surface-container-lowest rounded-3xl p-space-lg shadow-sm flex flex-col gap-space-lg">
+<!-- 宠物基本信息 -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<h2 class="font-headline-md text-headline-md text-on-surface truncate">豆包</h2>
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary-fixed text-on-primary-fixed shrink-0" title="男生">
+<span class="material-symbols-outlined text-[18px]">male</span>
+</span>
+</div>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md shrink-0">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+              距离你 1.2km
+            </span>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm text-on-surface-variant font-body-md text-body-md">
+<span>金毛寻回犬</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span>8个月</span>
+</div>
+</div>
+<!-- 三列健康状态卡片 -->
+<div class="grid grid-cols-3 gap-gutter">
+<div class="flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl bg-primary-fixed/45 text-on-surface">
+<span class="material-symbols-outlined text-[22px] text-primary" style="font-variation-settings: 'FILL' 1;">vaccines</span>
+<span class="font-label-md text-label-md text-on-surface">已疫苗</span>
+</div>
+<div class="flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl bg-primary-fixed/45 text-on-surface">
+<span class="material-symbols-outlined text-[22px] text-primary" style="font-variation-settings: 'FILL' 1;">health_and_safety</span>
+<span class="font-label-md text-label-md text-on-surface">已绝育</span>
+</div>
+<div class="flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl bg-primary-fixed/45 text-on-surface">
+<span class="material-symbols-outlined text-[22px] text-primary" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-label-md text-label-md text-on-surface">已驱虫</span>
+</div>
+</div>
+<!-- TA 的故事 -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[20px] text-primary" style="font-variation-settings: 'FILL' 1;">pets</span>
+            TA 的故事
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            豆包是个爱笑的小太阳，今年刚满8个月。刚来到救助站时有点怕生，但只要给它一个软软的毛绒玩具，它就会立刻摇着尾巴靠过来。它性格温顺亲人，喜欢在午后晒着太阳打盹，也已经学会了定点上厕所和基础的“坐下”口令，正在期待一个永远温暖的家。
+          </p>
+</div>
+<!-- 救助机构卡片 -->
+<div class="flex items-center justify-between gap-space-sm p-space-md rounded-2xl bg-surface-container-low">
+<div class="flex items-center gap-space-sm min-w-0">
+<img class="w-12 h-12 rounded-full object-cover shrink-0 bg-surface-container" data-alt="Minimalist warm illustration avatar of a caring animal shelter logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpKO33Pbdx6oULVv4MoyYmr8xZ3-y__dHUw7QE3PVwO7iFDwibZnVGT5e-mnMxR_9uJwNjk8_28waV6Jf7YcVRvbttjwXHuudUJyTsq9asL30ecfPcnyJO1Yfs7YuK_sfkG3VOnaEe2gxxcx_0wc9W3BIBkq-Ygv_5-tehn-2zsSL_h0wQq4zHjFwdi8_zvLGUqO8suILtlgNdSGJRZtkPkWxa7Qk2-T-Nsy2q1uY"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1 min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">暖爪流浪动物救助站</span>
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">已认证救助机构 · 回复率 98%</span>
+</div>
+</div>
+<button class="px-4 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shrink-0 active:scale-95 transition-transform" id="msg-shelter-btn" type="button">
+            私信
+          </button>
+</div>
+</div>
+<!-- 底部固定双操作栏 -->
+<div class="sticky bottom-4 z-30 w-full bg-surface-container-lowest/95 backdrop-blur-md rounded-full p-2 shadow-lg flex items-center gap-space-sm">
+<button class="flex-1 h-12 rounded-full bg-secondary-container text-on-secondary-container font-label-lg text-label-lg flex items-center justify-center gap-1.5 active:scale-95 transition-transform" id="contact-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">chat_bubble_outline</span>
+          联系救助人
+        </button>
+<button class="flex-[1.3] h-12 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-1.5 shadow-md active:scale-95 transition-transform" id="adopt-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+          申请领养
+        </button>
+</div>
+</div>
+<!-- 轻量提示 Toast -->
+<div class="pointer-events-none fixed bottom-24 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md shadow-md opacity-0 transition-opacity duration-200 whitespace-nowrap" id="toast"></div>
+</main>
+<script>
+    (function () {
+      const carousel = document.getElementById('pet-carousel');
+      const dots = document.querySelectorAll('#carousel-dots button');
+      let currentIndex = 0;
+      const totalSlides = dots.length;
+
+      function goToSlide(index) {
+        currentIndex = (index + totalSlides) % totalSlides;
+        carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+        dots.forEach((dot, i) => {
+          if (i === currentIndex) {
+            dot.classList.remove('w-1.5', 'bg-surface/50');
+            dot.classList.add('w-5', 'bg-surface');
+          } else {
+            dot.classList.remove('w-5', 'bg-surface');
+            dot.classList.add('w-1.5', 'bg-surface/50');
+          }
+        });
+      }
+
+      dots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          goToSlide(Number(dot.dataset.index));
+        });
+      });
+
+      let touchStartX = 0;
+      carousel.addEventListener('touchstart', (e) => {
+        touchStartX = e.touches[0].clientX;
+      }, { passive: true });
+
+      carousel.addEventListener('touchend', (e) => {
+        const diff = touchStartX - e.changedTouches[0].clientX;
+        if (Math.abs(diff) > 40) {
+          goToSlide(diff > 0 ? currentIndex + 1 : currentIndex - 1);
+        }
+      }, { passive: true });
+
+      const toast = document.getElementById('toast');
+      let toastTimer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.remove('opacity-0');
+        toast.classList.add('opacity-100');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('opacity-100');
+          toast.classList.add('opacity-0');
+        }, 2000);
+      }
+
+      const favBtn = document.getElementById('fav-btn');
+      const favIcon = document.getElementById('fav-icon');
+      let isFav = false;
+      favBtn.addEventListener('click', () => {
+        isFav = !isFav;
+        favIcon.style.fontVariationSettings = isFav ? "'FILL' 1" : "'FILL' 0";
+        favBtn.classList.toggle('scale-110', isFav);
+        setTimeout(() => favBtn.classList.remove('scale-110'), 180);
+        showToast(isFav ? '已收藏豆包' : '已取消收藏');
+      });
+
+      document.getElementById('share-btn').addEventListener('click', () => {
+        showToast('已复制豆包的主页链接');
+      });
+
+      document.getElementById('msg-shelter-btn').addEventListener('click', () => {
+        showToast('正在打开与暖爪救助站的对话');
+      });
+
+      document.getElementById('contact-btn').addEventListener('click', () => {
+        showToast('已为您转接救助人联系方式');
+      });
+
+      document.getElementById('adopt-btn').addEventListener('click', () => {
+        showToast('已开启豆包的领养申请表');
+      });
+    })();
+  </script>
+</body></html>

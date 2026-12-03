@@ -1,0 +1,6 @@
+{
+  "name": "暖爪领养 · 发现无条件的爱",
+  "description": "温暖治愈与清新自然双主题宠物领养平台，提供附近待领养宠物发现、详情浏览、三步领养申请、救助站沟通与领养进度追踪。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

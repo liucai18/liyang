@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+
+<html class="" lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Nunito+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "secondary-fixed-dim": "#c2c8c5",
+          "error": "#ba1a1a",
+          "surface-container-lowest": "#ffffff",
+          "on-error-container": "#93000a",
+          "on-background": "#1a1c1b",
+          "inverse-primary": "#9bd2bc",
+          "surface-variant": "#e2e3e0",
+          "surface-bright": "#f9f9f6",
+          "surface-container-high": "#e8e8e5",
+          "surface-tint": "#336856",
+          "on-surface": "#1a1c1b",
+          "primary": "#306553",
+          "outline-variant": "#c0c9c3",
+          "on-secondary-fixed": "#171d1b",
+          "primary-container": "#4a7f6b",
+          "surface-container-low": "#f4f4f1",
+          "primary-fixed": "#b6eed7",
+          "on-primary-fixed-variant": "#18503f",
+          "on-tertiary-container": "#fffbff",
+          "on-secondary-container": "#5e6462",
+          "surface-container-highest": "#e2e3e0",
+          "on-tertiary-fixed": "#360e0d",
+          "tertiary-container": "#a16461",
+          "on-primary": "#ffffff",
+          "background": "#f9f9f6",
+          "surface-container": "#eeeeeb",
+          "secondary": "#59605e",
+          "tertiary": "#844d49",
+          "on-tertiary": "#ffffff",
+          "on-surface-variant": "#404944",
+          "on-primary-fixed": "#002117",
+          "surface-dim": "#dadad7",
+          "primary-fixed-dim": "#9bd2bc",
+          "error-container": "#ffdad6",
+          "outline": "#707974",
+          "on-primary-container": "#f5fff8",
+          "tertiary-fixed-dim": "#fdb4af",
+          "secondary-fixed": "#dee4e1",
+          "on-secondary": "#ffffff",
+          "inverse-on-surface": "#f1f1ee",
+          "inverse-surface": "#2f312f",
+          "tertiary-fixed": "#ffdad7",
+          "on-tertiary-fixed-variant": "#6b3835",
+          "on-secondary-fixed-variant": "#424846",
+          "secondary-container": "#dbe1de",
+          "surface": "#f9f9f6",
+          "on-error": "#ffffff"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "1rem",
+          "space-xl": "2rem",
+          "space-lg": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem",
+          "space-xs": "0.25rem",
+          "gutter": "0.75rem"
+        },
+        "fontFamily": {
+          "headline-md": [
+            "Plus Jakarta Sans"
+          ],
+          "label-md": [
+            "Plus Jakarta Sans"
+          ],
+          "label-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "title-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "title-md": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "title-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "label-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "fontWeight": "500"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "500"
+            }
+          ],
+          "title-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "600"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-sm": [
+            "12px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "title-md": [
+            "16px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "title-lg": [
+            "18px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="返回" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined">arrow_back_ios_new</span></button><img alt="Fresh Pet Adoption Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTFPJhhF1j6I0ydcIzWx7lNUf2Nv0NKRRAqQggeDQLR71NS5ieNL_BG2zeomtsMcsTbT717vjLaIHG9OkMd06PMbiSqpV52ossfhT8DBZ4FGHz0Xy7pJG-XLQE0K_gUMiTR4jZ6LuEeMD0pzFkYUCXSW2AJt56PYscuVIYTfF8o0Ki412k1dKBERyntAecSWHT_Sz10AkZAM_yVTpSGEsveXCbB4bLEiy6uV-n1SU"/><h1 class="font-headline-sm text-headline-sm text-on-surface ml-1">领养申请表</h1></div><div class="flex items-center justify-center w-11 h-11"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl09iRkoNqma46P4d_bSgsveLgfO9pR43FkajFmalNUCtOUmyG4osDo0zXuD1TVzDT2o9OKnctdLJZpaXp6MCipYRhtxQ3tKLPnqWIfXFIOlMvJxwWvZa3yYSLB5ZGXELv0AxFDn2VsMSd4sXKEwen9Ajf0o_v_5rE0q3oKVU3iEPY0MBhIiyutv3pskPpcDjY7P8kn1fCu-AAn0hOvoeJmLKpin0JVmh-b5o23Pc"/></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-1"><div class="flex flex-col w-full gap-space-lg pb-28">
+<!-- 顶部 3 步式进度条 -->
+<section class="flex flex-col gap-space-sm pt-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary">第 1 步 / 共 3 步</span>
+<span class="font-label-md text-label-md text-on-surface-variant">基本信息与居住环境</span>
+</div>
+<div class="flex items-center gap-space-xs w-full">
+<div class="h-2 flex-1 rounded-full bg-primary-container transition-all duration-300"></div>
+<div class="h-2 flex-1 rounded-full bg-secondary-container"></div>
+<div class="h-2 flex-1 rounded-full bg-secondary-container"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">只需 2 分钟，让我们更了解你和未来的生活环境。</p>
+</section>
+<!-- 待领养宠物摘要小卡片 -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_8px_24px_rgba(26,28,27,0.05)] flex items-center gap-space-md">
+<div class="relative w-16 h-16 shrink-0 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A cheerful 6-month-old golden retriever puppy named Doubao sitting on a sunlit warm wooden floor in a calm, airy indoor shelter room, soft sage green plants in the background, warm natural morning light, gentle and trusting eyes, minimalist modern pet photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKklYd0g3m_uGywuNI7txfSlBHxxse0drpqpExdy9QE8I0IMMMeAPkpd15Ahrgtk0DS4CaqGG3rw2NcV7dh23BRtjIj0SGW1qiEwkB7MYHWdGaHi_yvuVvBHvCHaFl_kydGx0EdMHmFD2e_zR_FMElTSyZcVTmWMuTzbe-r-UmoTfTLur_FK2umwbhFXjrA7pxXlcetmQzcqq4FmIH7MHx120ht4T0jsapyT_zzss"/>
+</div>
+<div class="flex flex-col min-w-0 flex-1 gap-0.5">
+<div class="flex items-center gap-space-xs">
+<span class="font-title-lg text-title-lg text-on-surface truncate">豆包</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm shrink-0">待领养</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">金毛寻回犬 · 6 个月 · 男孩</span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+        已疫苗 · 性格亲人
+      </span>
+</div>
+</section>
+<!-- 表单分区 -->
+<form class="flex flex-col gap-space-lg" id="adoptionForm">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_8px_24px_rgba(26,28,27,0.04)] flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5" for="applicant-name">
+<span class="material-symbols-outlined text-[18px] text-primary">person</span>
+          您的称呼
+        </label>
+<input class="w-full h-12 px-4 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline border-0 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="applicant-name" placeholder="例如：林先生 / 小林" type="text"/>
+</div>
+<div class="flex flex-col gap-space-sm">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5" for="applicant-phone">
+<span class="material-symbols-outlined text-[18px] text-primary">call</span>
+          联系电话
+        </label>
+<input class="w-full h-12 px-4 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline border-0 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="applicant-phone" placeholder="用于接收救助站回访与面谈通知" type="tel"/>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_8px_24px_rgba(26,28,27,0.04)] flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">home</span>
+          居住类型
+        </span>
+<div class="flex flex-wrap gap-space-sm" data-radio-group="housing">
+<button class="radio-pill px-4 py-2.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-[0_4px_12px_rgba(90,143,123,0.25)]" data-value="自有住房" type="button">自有住房</button>
+<button class="radio-pill px-4 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md transition-all" data-value="整租" type="button">整租</button>
+<button class="radio-pill px-4 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md transition-all" data-value="合租" type="button">合租</button>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">pets</span>
+          是否有养宠经验
+        </span>
+<div class="flex flex-wrap gap-space-sm" data-radio-group="experience">
+<button class="radio-pill px-4 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md transition-all" data-value="有经验" type="button">有经验</button>
+<button class="radio-pill px-4 py-2.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-[0_4px_12px_rgba(90,143,123,0.25)]" data-value="新手初次养宠" type="button">新手初次养宠</button>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-md bg-surface-container-low rounded-xl p-space-md">
+<div class="flex flex-col gap-0.5 min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface">家庭成员是否同意领养</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">同住人或家人均已知情并支持</span>
+</div>
+<button aria-checked="true" class="relative w-14 h-8 rounded-full bg-primary-container transition-colors shrink-0 p-1 flex items-center justify-end" id="family-consent-toggle" role="switch" type="button">
+<span class="toggle-thumb block w-6 h-6 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span>
+</button>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_8px_24px_rgba(26,28,27,0.04)] flex flex-col gap-space-sm">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5" for="adoption-reason">
+<span class="material-symbols-outlined text-[18px] text-primary">edit_note</span>
+        简单介绍您的日常作息与领养原因
+      </label>
+<textarea class="w-full p-4 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline resize-none border-0 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="adoption-reason" maxlength="200" placeholder="例如：朝九晚六居家办公较多，每天早晚都可以带豆包散步，希望能给它一个温暖稳定的家..." rows="4"></textarea>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">真诚的分享有助于提高审核通过率</span>
+<span class="font-label-sm text-label-sm text-outline" id="reason-counter">0 / 200</span>
+</div>
+</div>
+</form>
+<!-- 底部固定主按钮 -->
+<div class="fixed bottom-0 left-0 right-0 z-40 bg-surface/90 backdrop-blur-xl px-margin py-space-md pb-safe shadow-[0_-4px_20px_rgba(26,28,27,0.05)]">
+<button class="w-full py-3.5 rounded-full bg-primary-container text-on-primary font-title-md text-title-md shadow-[0_12px_32px_rgba(90,143,123,0.28)] active:scale-[0.98] transition-all flex items-center justify-center gap-2" id="next-step-btn" type="button">
+<span>下一步</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<script>
+  (function () {
+    document.querySelectorAll('[data-radio-group]').forEach(function (group) {
+      var pills = group.querySelectorAll('.radio-pill');
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          pills.forEach(function (btn) {
+            btn.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-[0_4px_12px_rgba(90,143,123,0.25)]');
+            btn.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+          });
+          pill.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+          pill.classList.add('bg-primary-container', 'text-on-primary', 'shadow-[0_4px_12px_rgba(90,143,123,0.25)]');
+        });
+      });
+    });
+
+    var toggle = document.getElementById('family-consent-toggle');
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        var checked = toggle.getAttribute('aria-checked') === 'true';
+        var nextState = !checked;
+        toggle.setAttribute('aria-checked', String(nextState));
+        if (nextState) {
+          toggle.classList.remove('bg-secondary-container', 'justify-start');
+          toggle.classList.add('bg-primary-container', 'justify-end');
+        } else {
+          toggle.classList.remove('bg-primary-container', 'justify-end');
+          toggle.classList.add('bg-secondary-container', 'justify-start');
+        }
+      });
+    }
+
+    var textarea = document.getElementById('adoption-reason');
+    var counter = document.getElementById('reason-counter');
+    if (textarea && counter) {
+      textarea.addEventListener('input', function () {
+        var len = textarea.value.length;
+        if (len > 200) {
+          textarea.value = textarea.value.slice(0, 200);
+          len = 200;
+        }
+        counter.textContent = len + ' / 200';
+      });
+    }
+
+    var nextBtn = document.getElementById('next-step-btn');
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function () {
+        nextBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check_circle</span><span>已保存，进入第 2 步</span>';
+        setTimeout(function () {
+          nextBtn.innerHTML = '<span>下一步</span><span class="material-symbols-outlined text-[20px]">arrow_forward</span>';
+        }, 1600);
+      });
+    }
+  })();
+</script></main></body></html>

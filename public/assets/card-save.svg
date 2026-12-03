@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <rect width="160" height="160" rx="24" fill="#EEF7F5"/>
+  <circle cx="80" cy="78" r="50" fill="#D8EDE8"/>
+  <!-- Volunteer / Vet shoulders in teal scrubs -->
+  <path d="M40 150C40 124 58 112 80 112C102 112 120 124 120 150H40Z" fill="#2D8B7E"/>
+  <path d="M68 112L80 128L92 112" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Volunteer head & hair -->
+  <circle cx="80" cy="64" r="24" fill="#3C2D27"/>
+  <circle cx="80" cy="70" r="18" fill="#FAD2BC"/>
+  <path d="M62 66C66 54 94 54 98 66C92 60 68 60 62 66Z" fill="#3C2D27"/>
+  <circle cx="73" cy="70" r="2.2" fill="#2D201A"/>
+  <circle cx="87" cy="70" r="2.2" fill="#2D201A"/>
+  <path d="M75 78C78 81 82 81 85 78" stroke="#A65A48" stroke-width="2" stroke-linecap="round"/>
+  <!-- Cute puppy held in arms -->
+  <ellipse cx="80" cy="116" rx="20" ry="17" fill="#F2B872"/>
+  <ellipse cx="64" cy="116" rx="6" ry="11" transform="rotate(15 64 116)" fill="#C98842"/>
+  <ellipse cx="96" cy="116" rx="6" ry="11" transform="rotate(-15 96 116)" fill="#C98842"/>
+  <circle cx="74" cy="114" r="2.3" fill="#2D201A"/>
+  <circle cx="86" cy="114" r="2.3" fill="#2D201A"/>
+  <ellipse cx="80" cy="119" rx="3.5" ry="2.5" fill="#3B2922"/>
+  <!-- Care heart badge -->
+  <circle cx="118" cy="44" r="14" fill="#FFFFFF"/>
+  <path d="M118 51C118 51 110 46 110 40.5C110 37.8 112.2 36 114.5 36C116 36 117.3 37 118 38C118.7 37 120 36 121.5 36C123.8 36 126 37.8 126 40.5C126 46 118 51 118 51Z" fill="#FF7E5F"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <rect width="160" height="160" rx="24" fill="#FFF4EC"/>
+  <circle cx="80" cy="84" r="50" fill="#FFE6D5"/>
+  <!-- Left floppy ear -->
+  <ellipse cx="42" cy="84" rx="16" ry="28" transform="rotate(14 42 84)" fill="#A9643B"/>
+  <!-- Right floppy ear -->
+  <ellipse cx="118" cy="84" rx="16" ry="28" transform="rotate(-14 118 84)" fill="#A9643B"/>
+  <!-- Head base -->
+  <ellipse cx="80" cy="84" rx="38" ry="36" fill="#C97E4D"/>
+  <!-- White facial blaze & muzzle -->
+  <path d="M72 52C72 48 88 48 88 52L85 78H75L72 52Z" fill="#FFFDF9"/>
+  <ellipse cx="80" cy="96" rx="22" ry="17" fill="#FFFDF9"/>
+  <!-- Eyes -->
+  <circle cx="64" cy="76" r="5" fill="#2D201A"/>
+  <circle cx="62.5" cy="74.5" r="1.6" fill="#FFFFFF"/>
+  <circle cx="96" cy="76" r="5" fill="#2D201A"/>
+  <circle cx="94.5" cy="74.5" r="1.6" fill="#FFFFFF"/>
+  <!-- Nose -->
+  <ellipse cx="80" cy="90" rx="8" ry="5.5" fill="#3B2922"/>
+  <ellipse cx="78" cy="88.5" rx="2.5" ry="1.2" fill="#765B50"/>
+  <!-- Smile & tongue -->
+  <path d="M72 99C74 103 78 103 80 100C82 103 86 103 88 99" stroke="#3B2922" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M76 102C76 108 84 108 84 102" fill="#FF8C7A"/>
+  <!-- Collar -->
+  <rect x="54" y="118" width="52" height="9" rx="4.5" fill="#FF7E5F"/>
+  <circle cx="80" cy="129" r="5" fill="#FFC857"/>
+</svg>

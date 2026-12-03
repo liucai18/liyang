@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+
+<html class="" data-immersive-translate-page-theme="light" imt-state="dual" imt-trans-position="after" imt-translation-dir="ltr" lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Nunito+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode: "class", theme: {extend: {colors: {"inverse-on-surface": "#ffede9", "on-error-container": "#93000a", "surface-bright": "#fff8f6", "surface-container-lowest": "#ffffff", "on-primary-fixed-variant": "#84240d", "error-container": "#ffdad6", primary: "#a53b22", "secondary-container": "#f4dbca", "on-tertiary": "#ffffff", "on-secondary-fixed-variant": "#544337", "on-secondary-fixed": "#26190f", "tertiary-fixed-dim": "#4bdbcb", "on-tertiary-fixed": "#00201d", background: "#fff8f6", secondary: "#6d5b4e", "on-tertiary-container": "#00423c", "on-secondary-container": "#725f52", "on-primary": "#ffffff", error: "#ba1a1a", "primary-container": "#ff7e5f", "surface-tint": "#a53b22", "primary-fixed": "#ffdad2", "inverse-primary": "#ffb4a3", "primary-fixed-dim": "#ffb4a3", tertiary: "#006a61", "surface-variant": "#f3ded9", "on-surface": "#241916", outline: "#8b716b", "on-background": "#241916", "on-secondary": "#ffffff", "secondary-fixed-dim": "#dac2b2", "surface-container": "#ffe9e4", "surface-dim": "#ebd5d1", surface: "#fff8f6", "outline-variant": "#dec0b9", "surface-container-high": "#f9e3df", "on-tertiary-fixed-variant": "#005049", "on-error": "#ffffff", "surface-container-low": "#fff0ed", "on-surface-variant": "#57423d", "secondary-fixed": "#f7decd", "on-primary-fixed": "#3d0700", "tertiary-fixed": "#6df8e7", "tertiary-container": "#00b8a9", "surface-container-highest": "#f3ded9", "inverse-surface": "#3a2d2a", "on-primary-container": "#721702"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"space-sm": "0.5rem", gutter: "0.75rem", margin: "1rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "space-xl": "2rem"}, fontFamily: {"label-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "title-sm": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], headline: ["Plus Jakarta Sans"], display: ["Plus Jakarta Sans"], body: ["Nunito Sans"], label: ["Plus Jakarta Sans"]}, fontSize: {"label-sm": ["11px", {lineHeight: "14px", letterSpacing: "0.02em", fontWeight: "500"}], "label-md": ["12px", {lineHeight: "16px", fontWeight: "500"}], "headline-lg": ["28px", {lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700"}], "title-sm": ["14px", {lineHeight: "20px", fontWeight: "600"}], "headline-sm": ["20px", {lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600"}], "body-sm": ["12px", {lineHeight: "18px", fontWeight: "400"}], "body-md": ["14px", {lineHeight: "20px", fontWeight: "400"}], "label-lg": ["14px", {lineHeight: "20px", fontWeight: "500"}], "body-lg": ["16px", {lineHeight: "24px", fontWeight: "400"}], "title-md": ["16px", {lineHeight: "22px", fontWeight: "600"}], "headline-md": ["24px", {lineHeight: "32px", letterSpacing: "-0.015em", fontWeight: "700"}], "title-lg": ["18px", {lineHeight: "24px", fontWeight: "600"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style data-id="immersive-translate-input-injected-css"></style><style data-id="immersive-translate-default-injected-css">:root {
+  --immersive-translate-theme-underline-borderColor: #72ece9;
+  --immersive-translate-theme-nativeUnderline-borderColor: #72ece9;
+  --immersive-translate-theme-nativeDashed-borderColor: #72ece9;
+  --immersive-translate-theme-nativeDotted-borderColor: #72ece9;
+  --immersive-translate-theme-highlight-backgroundColor: #ffff00;
+  --immersive-translate-theme-dashed-borderColor: #59c1bd;
+  --immersive-translate-theme-blockquote-borderColor: #cc3355;
+  --immersive-translate-theme-thinDashed-borderColor: #ff374f;
+  --immersive-translate-theme-dashedBorder-borderColor: #94a3b8;
+  --immersive-translate-theme-dashedBorder-borderRadius: 0;
+  --immersive-translate-theme-solidBorder-borderColor: #94a3b8;
+  --immersive-translate-theme-solidBorder-borderRadius: 0;
+  --immersive-translate-theme-dotted-borderColor: #94a3b8;
+  --immersive-translate-theme-wavy-borderColor: #72ece9;
+  --immersive-translate-theme-dividingLine-borderColor: #94a3b8;
+  --immersive-translate-theme-grey-textColor: #2f4f4f;
+  --immersive-translate-theme-marker-backgroundColor: #fbda41;
+  --immersive-translate-theme-marker-backgroundColor-rgb: 251, 218, 65;
+  --immersive-translate-theme-marker2-backgroundColor: #ffff00;
+  --immersive-translate-theme-background-backgroundColor: #dbafaf;
+  --immersive-translate-theme-background-backgroundColor-rgb: 219, 175, 175;
+  --immersive-translate-theme-background-backgroundOpacity: 12;
+  --immersive-translate-theme-opacity-opacity: 10;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-pre-whitespace {
+  white-space: pre-wrap !important;
+}
+
+[imt-state="dual"] .immersive-translate-pdf-target-container {
+  position: absolute;
+  background-color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    sans-serif;
+  top: 0;
+  width: 600px;
+  height: 100%;
+  z-index: 2;
+  line-height: 1.3;
+  font-size: 16px;
+}
+[imt-state="dual"] .immersive-translate-target-wrapper[dir="rtl"] {
+  text-align: right;
+}
+
+.immersive-translate-target-wrapper {
+  font-feature-settings: normal;
+}
+
+[imt-state="dual"]
+  .immersive-translate-pdf-target-container
+  .immersive-translate-target-wrapper {
+  color: rgb(0, 0, 0);
+  white-space: normal;
+  position: absolute;
+}
+
+[imt-state="dual"]
+  .immersive-translate-pdf-target-container
+  .immersive-translate-target-wrapper
+  font {
+  color: inherit;
+  white-space: inherit;
+  position: unset;
+}
+
+[imt-state="translation"] .immersive-translate-target-wrapper > br {
+  display: none;
+}
+
+[imt-state="translation"]
+  .immersive-translate-target-translation-block-wrapper {
+  margin: 0 !important;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-block-wrapper {
+  margin: var(--immersive-translate-translation-spacing, 8px) 0 8px !important;
+  display: inline-block;
+}
+
+.imt-mouse-hover-power-user-compare
+  .immersive-translate-target-translation-block-wrapper {
+  background-color: rgba(226, 60, 124, 0.12);
+  padding: 6px;
+}
+
+[imt-trans-position="before"]
+  .immersive-translate-target-translation-block-wrapper {
+  display: block;
+}
+
+[imt-trans-position="before"]
+  .immersive-translate-target-translation-block-wrapper {
+  margin-top: 0 !important;
+  margin-bottom: var(--immersive-translate-translation-spacing, 8px) !important;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-pdf-block-wrapper {
+  margin: 0 !important;
+  display: inline-block;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-grey-inner,
+[imt-state="translation"] .immersive-translate-target-translation-theme-grey-inner,
+[imt-state="translation"]
+  [data-imt-translation-only="1"].immersive-translate-target-inner.immersive-translate-target-translation-theme-grey {
+  color: var(--immersive-translate-theme-grey-textColor);
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-underline-inner {
+  border-bottom: 1px solid
+    var(--immersive-translate-theme-underline-borderColor) !important;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-nativeUnderline-inner,
+[imt-state="translation"]
+  .immersive-translate-target-translation-theme-nativeUnderline-inner,
+[imt-state="translation"]
+  [data-imt-translation-only="1"].immersive-translate-target-inner.immersive-translate-target-translation-theme-nativeUnderline {
+  text-decoration: underline !important;
+  text-decoration-color: var(
+    --immersive-translate-theme-nativeUnderline-borderColor
+  ) !important;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-block-wrapper-theme-dashedBorder {
+  border: 1px dashed var(--immersive-translate-theme-dashedBorder-borderColor) !important;
+  border-radius: var(
+    --immersive-translate-theme-dashedBorder-borderRadius
+  ) !important;
+  padding: 6px;
+  margin-top: 2px;
+  display: inline-block;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-inline-wrapper-theme-dashedBorder {
+  border: 1px dashed var(--immersive-translate-theme-dashedBorder-borderColor) !important;
+  border-radius: var(
+    --immersive-translate-theme-dashedBorder-borderRadius
+  ) !important;
+  padding: 2px;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-block-wrapper-theme-solidBorder {
+  border: 1px solid var(--immersive-translate-theme-solidBorder-borderColor) !important;
+  border-radius: var(
+    --immersive-translate-theme-solidBorder-borderRadius
+  ) !important;
+  padding: 6px;
+  margin-top: 2px;
+  display: inline-block;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-inline-wrapper-theme-solidBorder {
+  border: 1px solid var(--immersive-translate-theme-solidBorder-borderColor) !important;
+  border-radius: var(
+    --immersive-translate-theme-solidBorder-borderRadius
+  ) !important;
+  padding: 2px;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-nativeDashed-inner,
+[imt-state="translation"]
+  .immersive-translate-target-translation-theme-nativeDashed-inner,
+[imt-state="translation"]
+  [data-imt-translation-only="1"].immersive-translate-target-inner.immersive-translate-target-translation-theme-nativeDashed {
+  text-decoration: underline !important;
+  text-decoration-color: var(
+    --immersive-translate-theme-nativeDashed-borderColor
+  ) !important;
+  text-decoration-style: dashed !important;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-thinDashed-inner {
+  border-bottom: 1px dashed
+    var(--immersive-translate-theme-thinDashed-borderColor) !important;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-dotted-inner {
+  background-image: linear-gradient(
+    to right,
+    var(--immersive-translate-theme-dotted-borderColor) 30%,
+    rgba(255, 255, 255, 0) 0%
+  );
+  background-position: bottom;
+  background-size: 5px 1px;
+  background-repeat: repeat-x;
+  padding-bottom: 3px;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-nativeDotted-inner,
+[imt-state="translation"]
+  .immersive-translate-target-translation-theme-nativeDotted-inner,
+[imt-state="translation"]
+  [data-imt-translation-only="1"].immersive-translate-target-inner.immersive-translate-target-translation-theme-nativeDotted {
+  text-decoration: underline !important;
+  text-decoration-color: var(
+    --immersive-translate-theme-nativeDotted-borderColor
+  ) !important;
+  text-decoration-style: dotted !important;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-wavy-inner,
+[imt-state="translation"] .immersive-translate-target-translation-theme-wavy-inner,
+[imt-state="translation"]
+  [data-imt-translation-only="1"].immersive-translate-target-inner.immersive-translate-target-translation-theme-wavy {
+  text-decoration: underline !important;
+  text-decoration-color: var(
+    --immersive-translate-theme-wavy-borderColor
+  ) !important;
+  text-decoration-style: wavy !important;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-dashed-inner {
+  background: linear-gradient(
+      to right,
+      var(--immersive-translate-theme-dashed-borderColor) 0%,
+      var(--immersive-translate-theme-dashed-borderColor) 50%,
+      transparent 50%,
+      transparent 100%
+    )
+    repeat-x left bottom;
+  background-size: 8px 2px;
+  padding-bottom: 2px;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-block-wrapper-theme-dividingLine::before {
+  content: "";
+  display: block;
+  max-width: 80px;
+  width: 10%;
+  border-top: 1px dashed
+    var(--immersive-translate-theme-dividingLine-borderColor);
+  padding-top: 8px;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-inline-wrapper-theme-dividingLine::before {
+  content: "";
+  border-left: 1px dashed
+    var(--immersive-translate-theme-dividingLine-borderColor);
+  max-height: 16px;
+  height: 16px;
+  padding-left: 8px;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-highlight-inner,
+[imt-state="translation"]
+  .immersive-translate-target-translation-theme-highlight-inner,
+[imt-state="translation"]
+  [data-imt-translation-only="1"].immersive-translate-target-inner.immersive-translate-target-translation-theme-highlight {
+  background: var(--immersive-translate-theme-highlight-backgroundColor);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-block-wrapper-theme-marker {
+  line-height: 1.5em;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-marker2-inner {
+  font-weight: bold;
+  text-shadow: 10px 0px 3px
+      var(--immersive-translate-theme-marker2-backgroundColor),
+    16px 3px 9px var(--immersive-translate-theme-marker2-backgroundColor),
+    2px 0px 6px var(--immersive-translate-theme-marker2-backgroundColor),
+    -12px 0px 12px var(--immersive-translate-theme-marker2-backgroundColor) !important;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-marker-inner {
+  /* TODO: add more texture */
+  background: linear-gradient(
+    to right,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.1),
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.9) 3%,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.9) 35%,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.9) 70%,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.8) 95%,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.3)
+  );
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-weakening,
+[imt-state="translation"] .immersive-translate-target-translation-theme-weakening,
+[imt-state="translation"]
+  [data-imt-translation-only="1"].immersive-translate-target-inner.immersive-translate-target-translation-theme-weakening {
+  opacity: 0.618 !important;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-italic,
+[imt-state="translation"] .immersive-translate-target-translation-theme-italic,
+[imt-state="translation"]
+  [data-imt-translation-only="1"].immersive-translate-target-inner.immersive-translate-target-translation-theme-italic {
+  font-style: italic !important;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-bold,
+[imt-state="translation"] .immersive-translate-target-translation-theme-bold,
+[imt-state="translation"]
+  [data-imt-translation-only="1"].immersive-translate-target-inner.immersive-translate-target-translation-theme-bold {
+  font-weight: bold !important;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-block-wrapper-theme-paper {
+  margin: 8px 0;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  padding: 16px 32px;
+  display: inline-block;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-block-wrapper-theme-blockquote {
+  border-left: 4px solid var(--immersive-translate-theme-blockquote-borderColor) !important;
+  padding-left: 12px !important;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  display: inline-block;
+}
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-mask-inner {
+  filter: blur(5px) !important;
+  transition: filter 0.3s ease !important;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+[data-immersive-translate-root-translation-theme="none"]
+  .immersive-translate-target-translation-theme-mask-inner {
+  filter: none !important;
+}
+
+[data-immersive-translate-root-translation-theme="mask"]
+  .immersive-translate-target-inner {
+  filter: blur(5px) !important;
+  transition: filter 0.3s ease !important;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+/* opacity theme start */
+
+[imt-state="dual"] .immersive-translate-target-translation-theme-opacity-inner {
+  filter: opacity(
+    calc(var(--immersive-translate-theme-opacity-opacity) * 1%)
+  ) !important;
+  transition: filter 0.3s ease !important;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+[data-immersive-translate-root-translation-theme="none"]
+  .immersive-translate-target-translation-theme-opacity-inner {
+  filter: none !important;
+}
+[data-immersive-translate-root-translation-theme="opacity"]
+  .immersive-translate-target-inner,
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-opacity-inner:hover {
+  filter: opacity(
+    calc(var(--immersive-translate-theme-opacity-opacity) * 1%)
+  ) !important;
+  transition: filter 0.3s ease !important;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-opacity-inner:hover {
+  filter: none !important;
+}
+
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-mask-inner:hover {
+  filter: none !important;
+}
+[data-immersive-translate-root-translation-theme="opacity"]
+  .immersive-translate-target-inner:hover {
+  filter: none !important;
+}
+
+[data-immersive-translate-root-translation-theme="mask"]
+  .immersive-translate-target-inner:hover {
+  filter: none !important;
+}
+
+/* opacity theme end */
+
+/* background theme start */
+[imt-state="dual"]
+  .immersive-translate-target-translation-block-wrapper-theme-background {
+  margin: 8px 0;
+  background: rgba(
+    var(--immersive-translate-theme-background-backgroundColor-rgb),
+    calc(var(--immersive-translate-theme-background-backgroundOpacity) * 1%)
+  );
+  border-radius: 4px;
+  box-shadow: unset !important;
+  padding: 12px;
+  display: inline-block;
+}
+[imt-state="dual"]
+  .immersive-translate-target-translation-theme-background-inner {
+  background: rgba(
+    var(--immersive-translate-theme-background-backgroundColor-rgb),
+    calc(var(--immersive-translate-theme-background-backgroundOpacity) * 1%)
+  );
+  padding-left: 6px;
+  padding-right: 6px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+[imt-state="dual"]
+  .immersive-translate-target-translation-block-wrapper
+  .immersive-translate-target-translation-theme-background-inner {
+  background: unset;
+  padding-left: unset;
+  padding-right: unset;
+}
+/* background theme end */
+
+/* vertical css , please remain it in the last one. */
+.immersive-translate-target-translation-vertical-block-wrapper {
+  margin: 0px 8px !important;
+}
+
+.immersive-translate-text {
+  font-size: 15px !important;
+}
+
+.immersive-translate-error-toast {
+  position: fixed;
+  top: 5%;
+  z-index: 99999999;
+  left: 0;
+  right: 0;
+  margin: auto;
+  max-width: 300px;
+  padding: 16px;
+  border-radius: 12px;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+@media all and (min-width: 750px) {
+  .immersive-translate-error-toast {
+    max-width: 400px;
+  }
+}
+
+.immersive-translate-clickable-button {
+  cursor: pointer;
+}
+
+.immersive-translate-help-button {
+  cursor: pointer;
+}
+
+.immersive-translate-loading-text:before {
+  content: "...";
+}
+
+/* dark mode for loading */
+
+@media only screen and (prefers-color-scheme: dark) {
+  .immersive-translate-loading {
+    border: 2px rgba(255, 255, 255, 0.25) solid !important;
+    border-top: 2px rgba(255, 255, 255, 1) solid !important;
+  }
+}
+
+.immersive-translate-error-wrapper {
+  position: relative;
+  display: inline-flex;
+  padding: 6px;
+  margin: 0 12px;
+  white-space: nowrap;
+  font-size: 0.9em;
+}
+[lang="zh-CN"] .immersive-translate-error-wrapper {
+  font-size: 0.75em;
+}
+[lang="zh-TW"] .immersive-translate-error-wrapper {
+  font-size: 0.75em;
+}
+
+.immersive-translate-tooltip {
+  position: relative;
+  display: inline-flex;
+  /* little indicater to indicate it's hoverable */
+}
+
+.immersive-translate-tooltip-content {
+  /* here's the magic */
+  position: absolute;
+  z-index: 100000000000;
+
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, 110%);
+  line-height: 1;
+  /* and add a small left margin */
+
+  /* basic styles */
+  width: max-content;
+  max-width: 250px;
+  word-wrap: break-word;
+  white-space: pre-line;
+  padding: 10px;
+  border-radius: 10px;
+  background: #000c;
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+  display: none;
+  /* hide by default */
+}
+
+.immersive-translate-tooltip:hover .immersive-translate-tooltip-content {
+  display: inline-block;
+}
+
+.immersive-translate-tooltip:hover + .immersive-translate-tooltip-content {
+  display: inline-block;
+}
+
+.immersive-translate-tooltip-content-table {
+  left: unset !important;
+  bottom: unset !important;
+  transform: translate(-10%, 50%) !important;
+}
+
+.immersive-translate-tooltip:hover:before {
+  display: inline-block;
+}
+
+.immersive-translate-loading-spinner {
+  vertical-align: middle !important;
+  width: 10px !important;
+  height: 10px !important;
+  display: inline-block !important;
+  margin: 0 4px !important;
+  border: 2px rgba(221, 244, 255, 0.6) solid !important;
+  border-top: 2px rgba(0, 0, 0, 0.375) solid !important;
+  border-left: 2px rgba(0, 0, 0, 0.375) solid !important;
+  border-radius: 50% !important;
+  padding: 0 !important;
+  -webkit-animation: immersive-translate-loading-animation 0.6s infinite linear !important;
+  animation: immersive-translate-loading-animation 0.6s infinite linear !important;
+}
+
+@-webkit-keyframes immersive-translate-loading-animation {
+  from {
+    -webkit-transform: rotate(0deg);
+  }
+
+  to {
+    -webkit-transform: rotate(359deg);
+  }
+}
+
+@keyframes immersive-translate-loading-animation {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(359deg);
+  }
+}
+
+.imt-image-status {
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--bg-2, #fff);
+  font-size: 14px;
+}
+</style><style data-id="immersive-translate-user-custom-style">:root {
+
+.immersive-translate-target-inner { font-family: inherit; }
+
+
+.immersive-translate-target-inner { font-family: inherit; }
+}
+</style><style data-id="immersive-translate-dynamic-injected-css">.immersive-translate-target-wrapper[dir='rtl'] {text-align: right;display:block!important;}
+[dir='rtl'] .immersive-translate-target-wrapper:not([dir]) {text-align:left;direction:ltr;}
+[imt-translation-dir=rtl] [data-imt-translation-only] {text-align:right;}
+.immersive-translate-target-wrapper {word-break:break-word; user-select:text; font-feature-settings:normal;}
+[imt-state=dual] .immersive-translate-target-translation-block-wrapper-theme-dividingLine::before {display:block;}
+[imt-trans-position=before] .immersive-translate-target-translation-block-wrapper {display:block!important;}
+[data-imt-clamp-unlocked] {scrollbar-width: none;-ms-overflow-style: none;}
+[data-imt-clamp-unlocked]::-webkit-scrollbar {display: none;}
+table [data-imt-split-divider] {display: none !important;}
+[class*='line-clamp-'] {-webkit-line-clamp: unset!important; max-height: unset!important;}
+.top-bar {overflow:hidden;}
+.PageContainer * {height:unset!important;}
+</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="font-body-md text-body-md text-on-surface flex flex-col min-h-screen bg-[#f9f9f6]"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Fresh Pet Adoption Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTFPJhhF1j6I0ydcIzWx7lNUf2Nv0NKRRAqQggeDQLR71NS5ieNL_BG2zeomtsMcsTbT717vjLaIHG9OkMd06PMbiSqpV52ossfhT8DBZ4FGHz0Xy7pJG-XLQE0K_gUMiTR4jZ6LuEeMD0pzFkYUCXSW2AJt56PYscuVIYTfF8o0Ki412k1dKBERyntAecSWHT_Sz10AkZAM_yVTpSGEsveXCbB4bLEiy6uV-n1SU"/><h1 class="font-headline-sm text-headline-sm text-on-surface">发现首页</h1></div><a class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors" data-path="个人中心" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl09iRkoNqma46P4d_bSgsveLgfO9pR43FkajFmalNUCtOUmyG4osDo0zXuD1TVzDT2o9OKnctdLJZpaXp6MCipYRhtxQ3tKLPnqWIfXFIOlMvJxwWvZa3yYSLB5ZGXELv0AxFDn2VsMSd4sXKEwen9Ajf0o_v_5rE0q3oKVU3iEPY0MBhIiyutv3pskPpcDjY7P8kn1fCu-AAn0hOvoeJmLKpin0JVmh-b5o23Pc"/></a></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-24 flex-1 bg-[#f9f9f6]"><div class="flex flex-col w-full gap-space-lg">
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[#5a8f7b] text-[18px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-lg text-label-lg">上海 · 徐汇区</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">keyboard_arrow_down</span>
+</button>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[#306553] bg-[#e8f0ec]">
+<span class="material-symbols-outlined text-[16px] text-[#5a8f7b]">volunteer_activism</span>
+<span class="font-label-sm text-label-sm">领养代替购买</span>
+</div>
+</div>
+<div class="relative flex items-center w-full bg-surface-container-lowest rounded-2xl px-4 py-3 shadow-[0_4px_16px_rgba(48,101,83,0.05)]">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-2.5">search</span>
+<input class="w-full bg-transparent text-on-surface placeholder:text-on-surface-variant/70 font-body-md text-body-md focus:outline-none" placeholder="搜索品种、性格或救助站" type="text"/>
+</div>
+</section>
+<section class="flex items-center gap-space-sm overflow-x-auto pb-1" id="category-chips">
+<button class="chip-btn shrink-0 flex items-center gap-1.5 px-4 py-2 rounded-full font-label-md text-label-md transition-all active:scale-95 bg-[#5a8f7b] text-on-primary shadow-[0_6px_16px_rgba(90,143,123,0.28)]" data-category="cat" type="button">
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>cruelty_free</span>
+<span>猫咪</span>
+</button>
+<button class="chip-btn shrink-0 flex items-center gap-1.5 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md transition-all active:scale-95" data-category="dog" type="button">
+<span class="material-symbols-outlined text-[16px]">sound_detection_dog_barking</span>
+<span>狗狗</span>
+</button>
+</section>
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">附近待领养</h2>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-3 py-1 rounded-full" id="pet-count">共 4 位毛孩子</span>
+</div>
+<div class="flex flex-col gap-space-lg" id="pet-feed">
+<article class="pet-card w-full bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_8px_24px_rgba(48,101,83,0.06)] transition-transform duration-200 active:scale-[0.99]" data-type="dog">
+<div class="relative w-full h-56">
+<img class="w-full h-full object-cover" data-alt="A cheerful Pembroke Welsh Corgi named Doubao sitting on a cozy cream-colored woven rug in a sunlit living room, soft warm afternoon sunlight streaming through sheer curtains, gentle coral and apricot pastel tones in the background, shallow depth of field, warm healing lifestyle photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdrZMSoOxkTwLwtoA19WcgdoxRUwrsfCfkbL44DU_r4V6p3ShEAgUJSwEKCA4cg_PqQ9SNV-4q58Y9LFIsEovgUVKfJENF5nY3zsp2lupuJP6v94PQb8LWlEXZOIjRYpf5ejQAGURipwQIUP7BepHKlJ4UQcfr1WQfRKYIXa92sbxKHIiZ34ZBBbxRD1h7Tw6AlNbi5cXF1XyqXaqvj93YRzPuc_fojeH9Yl_zCL8"/>
+<button aria-label="收藏" class="fav-btn absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-surface/85 backdrop-blur-md flex items-center justify-center text-on-surface-variant shadow-sm transition-transform active:scale-90" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3.5 px-3 py-1 rounded-full bg-surface/85 backdrop-blur-md flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px] text-[#5a8f7b]" style="font-variation-settings: 'FILL' 1;">near_me</span>
+<span class="font-label-sm text-label-sm text-on-surface" data-imt-p="1">1.2km<font class="notranslate immersive-translate-target-wrapper" data-immersive-translate-loading-id="" id="1" lang="zh-CN" translate="no">  <font class="immersive-translate-loading-spinner notranslate"></font></font></span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<h3 class="font-title-lg text-title-lg text-on-surface truncate">豆包</h3>
+<span class="material-symbols-outlined text-[18px] text-[#5a8f7b]" title="男孩">male</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">1岁</span>
+</div>
+<span class="font-label-md text-label-md text-on-secondary-container">柯基犬</span>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-secondary-container font-label-sm text-label-sm">粘人</span>
+<span class="px-2.5 py-1 rounded-full font-label-sm text-label-sm text-[#306553] bg-[#e8f0ec]">已绝育</span>
+<span class="px-2.5 py-1 rounded-full font-label-sm text-label-sm text-[#306553] bg-[#e8f0ec]">已疫苗</span>
+</div>
+</div>
+</article>
+<article class="pet-card w-full bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_8px_24px_rgba(48,101,83,0.06)] transition-transform duration-200 active:scale-[0.99]" data-type="cat">
+<div class="relative w-full h-56">
+<img class="w-full h-full object-cover" data-alt="A fluffy golden shaded British Shorthair kitten named Naitang curled up on a soft apricot linen cushion, big round curious amber eyes looking at the camera, warm morning light, creamy minimalist home interior, cozy and heartwarming pet portrait photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXEi5ZNGtRwnG0U8k2bQqE9LwDbcgAXsVA5Xsk4evE17rlZm2if68ZOP3d2lV9aYaL5j4CKLD_kXuM1C6NXbJfgJrRix8v8MZqUfHxDC8ihQwVNQzHdUEL6QhkE6sDXtHc-M2pd30EycAoxCf-4YEKKa7SMo2zP7XKA697JlanMMe0sgaivbK5T4UGC2g4eX3wN6oKYLeWfIkKU6RL69kE-stZf_AZ-QMusJNW5CI"/>
+<button aria-label="收藏" class="fav-btn absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-surface/85 backdrop-blur-md flex items-center justify-center text-on-surface-variant shadow-sm transition-transform active:scale-90" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3.5 px-3 py-1 rounded-full bg-surface/85 backdrop-blur-md flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px] text-[#5a8f7b]" style="font-variation-settings: 'FILL' 1;">near_me</span>
+<span class="font-label-sm text-label-sm text-on-surface" data-imt-p="1">1.8km<font class="notranslate immersive-translate-target-wrapper" data-immersive-translate-loading-id="" id="2" lang="zh-CN" translate="no">  <font class="immersive-translate-loading-spinner notranslate"></font></font></span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<h3 class="font-title-lg text-title-lg text-on-surface truncate">奶糖</h3>
+<span class="material-symbols-outlined text-[18px] text-tertiary" title="女孩">female</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">8个月</span>
+</div>
+<span class="font-label-md text-label-md text-on-secondary-container">英短金渐层</span>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-secondary-container font-label-sm text-label-sm">亲人</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-secondary-container font-label-sm text-label-sm">爱撒娇</span>
+<span class="px-2.5 py-1 rounded-full font-label-sm text-label-sm text-[#306553] bg-[#e8f0ec]">已疫苗</span>
+</div>
+</div>
+</article>
+<article class="pet-card w-full bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_8px_24px_rgba(48,101,83,0.06)] transition-transform duration-200 active:scale-[0.99]" data-type="cat">
+<div class="relative w-full h-56">
+<img class="w-full h-full object-cover" data-alt="A playful black and white tuxedo cat named Oreo peeking out from behind a warm beige knitted blanket, bright expressive green eyes, soft warm indoor lighting with creamy tones, candid and joyful pet photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJWrlNzfqrNtf92KyseVwSXZ1FhMXlLkW3rU4bQCNvh9230fPs20VcuZSGNxyZWMywPxl9KQLjiKqIgxUdpqtoEdI9IMjf4ToBXi6no9jUm5AY2u3wOj0NZ8RpsoQIO0Vlw_-j0lecrq8ie_K3PXKNFn4s8svQIcYlJ-b0uFJAa7DzbGlQ6U-xxU_kEQQfX_9zdqYUT35bnWepcb3CqF-SvhPavk2MATqRS2n6Jfs"/>
+<button aria-label="收藏" class="fav-btn absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-surface/85 backdrop-blur-md flex items-center justify-center text-on-surface-variant shadow-sm transition-transform active:scale-90" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3.5 px-3 py-1 rounded-full bg-surface/85 backdrop-blur-md flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px] text-[#5a8f7b]" style="font-variation-settings: 'FILL' 1;">near_me</span>
+<span class="font-label-sm text-label-sm text-on-surface" data-imt-p="1">2.4km</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<h3 class="font-title-lg text-title-lg text-on-surface truncate">奥利奥</h3>
+<span class="material-symbols-outlined text-[18px] text-[#5a8f7b]" title="男孩">male</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">2岁</span>
+</div>
+<span class="font-label-md text-label-md text-on-secondary-container">奶牛猫</span>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-secondary-container font-label-sm text-label-sm">活泼</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-secondary-container font-label-sm text-label-sm">干饭王</span>
+<span class="px-2.5 py-1 rounded-full font-label-sm text-label-sm text-[#306553] bg-[#e8f0ec]">已绝育</span>
+</div>
+</div>
+</article>
+<article class="pet-card w-full bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_8px_24px_rgba(48,101,83,0.06)] transition-transform duration-200 active:scale-[0.99]" data-type="small">
+<div class="relative w-full h-56">
+<img class="w-full h-full object-cover" data-alt="An adorable cream-white Holland Lop bunny named Nuomi resting on a soft pastel peach mat, long floppy ears, gentle dark eyes, surrounded by warm sunlight in a cozy minimalist room, soft healing aesthetic photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL4xqe0ojBXHrTt7wQhzyWbRObi2pRgaD00kMVczRMsg7L13yakt6bAMKExrB4-CgNXdOx2Xid_oZ-ndlS8_TE8tTm-lO0p8VcYS1_qkVpp26G6F94Q3vegkeIR3Kgeuue1-H0T1yYJBjr_vUfSKz1Z_fL2MqsO3jhHX25lmF21oAae3PGB4sh5uNZEQq8hAdYf_a6DOWnHfzmYQ0OsvjKVHwHqL_c5lf_nkh374A"/>
+<button aria-label="收藏" class="fav-btn absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-surface/85 backdrop-blur-md flex items-center justify-center text-on-surface-variant shadow-sm transition-transform active:scale-90" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3.5 px-3 py-1 rounded-full bg-surface/85 backdrop-blur-md flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px] text-[#5a8f7b]" style="font-variation-settings: 'FILL' 1;">near_me</span>
+<span class="font-label-sm text-label-sm text-on-surface" data-imt-p="1">3.1km</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<h3 class="font-title-lg text-title-lg text-on-surface truncate">糯米</h3>
+<span class="material-symbols-outlined text-[18px] text-tertiary" title="女孩">female</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">6个月</span>
+</div>
+<span class="font-label-md text-label-md text-on-secondary-container">垂耳兔</span>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-secondary-container font-label-sm text-label-sm">安静</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-secondary-container font-label-sm text-label-sm">温顺</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-secondary-container font-label-sm text-label-sm">爱吃草</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+</div>
+<script>
+  document.querySelectorAll('.fav-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isFav = btn.classList.toggle('is-fav');
+      if (isFav) {
+        icon.style.fontVariationSettings = "'FILL' 1";
+        btn.classList.remove('text-on-surface-variant');
+        btn.classList.add('text-tertiary');
+      } else {
+        icon.style.fontVariationSettings = "'FILL' 0";
+        btn.classList.remove('text-tertiary');
+        btn.classList.add('text-on-surface-variant');
+      }
+    });
+  });
+
+  const chips = document.querySelectorAll('.chip-btn');
+  const cards = document.querySelectorAll('.pet-card');
+  const countEl = document.getElementById('pet-count');
+
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      const category = chip.dataset.category;
+      chips.forEach(c => {
+        c.classList.remove('bg-[#5a8f7b]', 'text-on-primary', 'shadow-[0_6px_16px_rgba(90,143,123,0.28)]');
+        c.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        const icon = c.querySelector('.material-symbols-outlined');
+        if (icon) icon.style.fontVariationSettings = "'FILL' 0";
+      });
+
+      chip.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+      chip.classList.add('bg-[#5a8f7b]', 'text-on-primary', 'shadow-[0_6px_16px_rgba(90,143,123,0.28)]');
+      const activeIcon = chip.querySelector('.material-symbols-outlined');
+      if (activeIcon) activeIcon.style.fontVariationSettings = "'FILL' 1";
+
+      let visibleCount = 0;
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.type === category) {
+          card.style.display = 'block';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      countEl.textContent = `共 ${visibleCount} 位毛孩子`;
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary"><div class="flex justify-around items-center h-20 px-margin"><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 transition-colors text-[#5a8f7b]" data-path="发现首页" href="#"><span class="material-symbols-outlined">pets</span><span class="font-label-sm text-label-sm">发现</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="消息沟通" href="#"><span class="material-symbols-outlined">chat_bubble</span><span class="font-label-sm text-label-sm">消息</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="个人中心" href="#"><span class="material-symbols-outlined">person</span><span class="font-label-sm text-label-sm">我的</span></a></div></nav>
+</body></html>
